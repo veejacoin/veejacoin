@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Veeja Coin — Think Big. Stay Veeja. A community-driven meme coin brand in development.">
+<title>Veeja Coin | Think Big. Stay Veeja.</title>
+<style>
+:root{--bg:#06150c;--panel:#10291a;--green:#61ed76;--muted:#bfd1c2;--line:#285b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{position:sticky;top:0;background:#0b2414ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:15px 5%;display:flex;align-items:center;justify-content:space-between;gap:16px;z-index:2}
+.brand{font-weight:900;letter-spacing:1px;color:var(--green);font-size:1.25rem}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;font-size:.92rem}
+.lang{border:1px solid var(--green);background:transparent;color:var(--green);padding:8px 12px;border-radius:20px;cursor:pointer}
+.hero{padding:90px 20px 75px;text-align:center;background:radial-gradient(ellipse at top,#164b27 0%,var(--bg) 65%)}
+.coin{width:112px;height:112px;border:5px solid #b8ffc0;border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;background:linear-gradient(145deg,#76ff83,#168b38);box-shadow:0 0 35px #4fe66a66;color:#063012;font-size:68px;font-weight:900}
+h1{font-size:clamp(2.7rem,8vw,5rem);line-height:1.05;margin:12px 0;color:var(--green)}
+h2{color:var(--green);font-size:2rem}.tag{font-size:1.2rem;font-weight:bold}
+p{color:var(--muted)}.pill{display:inline-block;border:1px solid #4a9959;border-radius:20px;padding:5px 12px;color:#baffc3;font-size:.8rem;margin-top:12px}
+.btn{display:inline-block;margin:18px 8px 0;padding:12px 20px;border-radius:28px;background:var(--green);color:#05200c;text-decoration:none;font-weight:bold}
+section{padding:55px 7%;max-width:1050px;margin:auto;text-align:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card strong{display:block;color:var(--green);font-size:1.45rem}
+.roadmap{text-align:left;max-width:650px;margin:22px auto}.roadmap p{padding:12px 15px;background:var(--panel);border-left:3px solid var(--green);border-radius:7px}
+.note{font-size:.86rem;color:#9eb5a3}footer{background:#0b2414;border-top:1px solid var(--line);padding:28px 7%;text-align:center}
+a:focus,button:focus{outline:2px solid white;outline-offset:3px}
+@media(max-width:650px){header{flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:12px}.hero{padding-top:65px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">VEEJA COIN</div>
+  <nav aria-label="Main navigation">
+    <a href="#about" data-en="About" data-hi="परिचय">About</a>
+    <a href="#tokenomics" data-en="Tokenomics" data-hi="टोकनोमिक्स">Tokenomics</a>
+    <a href="#roadmap" data-en="Roadmap" data-hi="रोडमैप">Roadmap</a>
+    <a href="#community" data-en="Community" data-hi="कम्युनिटी">Community</a>
+  </nav>
+  <button class="lang" id="langBtn" type="button">हिंदी</button>
+</header>
+<main>
+  <div class="hero">
+    <div class="coin" aria-label="V coin symbol">V</div>
+    <h1>VEEJA COIN</h1>
+    <div class="tag" data-en="Think Big. Stay Veeja." data-hi="बड़ा सोचो। Veeja के साथ आगे बढ़ो।">Think Big. Stay Veeja.</div>
+    <p data-en="A community-driven meme coin brand built around creativity, transparency and fun." data-hi="क्रिएटिविटी, पारदर्शिता और मनोरंजन पर आधारित एक कम्युनिटी-ड्रिवन मीम कॉइन ब्रांड।">A community-driven meme coin brand built around creativity, transparency and fun.</p>
+    <span class="pill" data-en="Early development · Not launched" data-hi="शुरुआती विकास · अभी लॉन्च नहीं हुआ">Early development · Not launched</span>
+    <p><a class="btn" href="#about" data-en="Discover Veeja" data-hi="Veeja के बारे में जानें">Discover Veeja</a></p>
+  </div>
+  <section id="about">
+    <h2 data-en="About Veeja" data-hi="Veeja के बारे में">About Veeja</h2>
+    <p data-en="Veeja Coin is an early-stage crypto brand concept. Our aim is to build an open, welcoming community and share clear information as the project develops." data-hi="Veeja Coin एक शुरुआती क्रिप्टो ब्रांड कॉन्सेप्ट है। हमारा उद्देश्य एक खुली और स्वागत करने वाली कम्युनिटी बनाना और प्रोजेक्ट के विकास के साथ स्पष्ट जानकारी साझा करना है।">Veeja Coin is an early-stage crypto brand concept. Our aim is to build an open, welcoming community and share clear information as the project develops.</p>
+  </section>
+  <section id="tokenomics">
+    <h2 data-en="Proposed Token Details" data-hi="प्रस्तावित टोकन जानकारी">Proposed Token Details</h2>
+    <div class="cards">
+      <div class="card"><strong>1,000,000,000,000</strong><span data-en="Proposed total supply" data-hi="प्रस्तावित कुल सप्लाई">Proposed total supply</span></div>
+      <div class="card"><strong>VEEJA</strong><span data-en="Proposed ticker" data-hi="प्रस्तावित टोकन सिंबल">Proposed ticker</span></div>
+      <div class="card"><strong>Solana</strong><span data-en="Planned blockchain" data-hi="प्रस्तावित ब्लॉकचेन">Planned blockchain</span></div>
+    </div>
+    <p class="note" data-en="These are proposals only. No token has been deployed; details may change." data-hi="ये केवल प्रस्ताव हैं। अभी कोई टोकन डिप्लॉय नहीं किया गया है; जानकारी बदल सकती है।">These are proposals only. No token has been deployed; details may change.</p>
+  </section>
+  <section id="roadmap">
+    <h2 data-en="Roadmap" data-hi="रोडमैप">Roadmap</h2>
+    <div class="roadmap">
+      <p data-en="Phase 1 — Brand identity and website" data-hi="फेज 1 — ब्रांड पहचान और वेबसाइट">Phase 1 — Brand identity and website</p>
+      <p data-en="Phase 2 — Community setup and feedback" data-hi="फेज 2 — कम्युनिटी बनाना और सुझाव लेना">Phase 2 — Community setup and feedback</p>
+      <p data-en="Phase 3 — Devnet learning and technical review" data-hi="फेज 3 — Devnet पर सीखना और तकनीकी समीक्षा">Phase 3 — Devnet learning and technical review</p>
+      <p data-en="Phase 4 — Compliance and mainnet launch assessment" data-hi="फेज 4 — नियमों की जाँच और mainnet लॉन्च का मूल्यांकन">Phase 4 — Compliance and mainnet launch assessment</p>
+    </div>
+  </section>
+  <section id="community">
+    <h2 data-en="Community" data-hi="कम्युनिटी">Community</h2>
+    <p data-en="Official community links will be added after they are created and verified." data-hi="आधिकारिक कम्युनिटी लिंक बनने और जाँचे जाने के बाद यहाँ जोड़े जाएँगे।">Official community links will be added after they are created and verified.</p>
+  </section>
+</main>
+<footer>
+  <div class="brand">VEEJA COIN</div>
+  <p class="note" data-en="This is an informational project page, not an offer to sell a financial product. Crypto assets are risky. Do your own research." data-hi="यह जानकारी देने वाला प्रोजेक्ट पेज है, किसी वित्तीय उत्पाद को बेचने का प्रस्ताव नहीं। क्रिप्टो एसेट जोखिम भरे हैं। अपनी रिसर्च स्वयं करें।">This is an informational project page, not an offer to sell a financial product. Crypto assets are risky. Do your own research.</p>
+</footer>
+<script>
+const btn=document.getElementById('langBtn');let lang='en';
+btn.addEventListener('click',()=>{
+  lang=lang==='en'?'hi':'en';
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[lang]);
+  btn.textContent=lang==='en'?'हिंदी':'English';
+});
+</script>
+</body>
+</html>
